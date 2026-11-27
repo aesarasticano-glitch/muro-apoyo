@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entre grietas, nos acompañamos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Encabezado fijo -->
+    <header class="app-header">
+      <div class="header-top">
+        <span class="header-icon">🤍</span>
+        <h1>Entre grietas, nos acompañamos</h1>
+      </div>
+      <p class="header-desc">
+        Un espacio tranquilo para escucharnos y acompañarnos. Escribe en 120 caracteres con respeto y empatía.
+      </p>
+    </header>
+
+    <!-- Muro infinito con pared y grieta continua -->
+    <main class="wall-container" id="wallContainer">
+      <div class="notes-grid" id="notesGrid">
+        <!-- Las notas se renderizan desde app.js -->
+      </div>
+    </main>
+
+    <!-- Barra inferior fija para publicar -->
+    <footer class="composer-bar">
+      <button type="button" class="toggle-composer-btn" id="toggleComposerBtn">
+        (Máx. 120 car.)
+      </button>
+
+      <form class="composer-form" id="composerForm">
+        <div class="color-picker" aria-label="Color de nota">
+          <button type="button" class="color-dot active" data-color="yellow" title="Amarillo"></button>
+          <button type="button" class="color-dot" data-color="pink" title="Rosado"></button>
+          <button type="button" class="color-dot" data-color="blue" title="Azul"></button>
+          <button type="button" class="color-dot" data-color="green" title="Verde"></button>
+          <span class="char-counter" id="charCounter">0 / 120</span>
+        </div>
+
+        <div class="input-row">
+          <textarea
+            id="noteInput"
+            maxlength="120"
+            rows="2"
+            placeholder="Escribe aquí cómo te sientes... (120 caracteres máx.)"
+            required
+          ></textarea>
+          <button type="submit" class="publish-btn">Publicar nota</button>
+        </div>
+      </form>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
