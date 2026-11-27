@@ -13,12 +13,6 @@ import {
   serverTimestamp
 } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyDvH2Cjk9Sd10VM-PivdsxWdr88WHorJwM",
   authDomain: "muro-apoyo.firebaseapp.com",
@@ -27,9 +21,6 @@ const firebaseConfig = {
   messagingSenderId: "202266137047",
   appId: "1:202266137047:web:45f8ce723d1c555f533b92"
 };
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
 
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
